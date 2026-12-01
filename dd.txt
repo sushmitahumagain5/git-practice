@@ -1,5 +1,3 @@
-<<<<<<< HEAD
-Hello susmgit statusfrombranch1 and from master
-=======
-Hello susmgit status onetwo
->>>>>>> new2
+ HEADHello susmgit statusfrom
+branch1 and from master
+
