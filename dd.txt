@@ -1,2 +1,1 @@
-Hello susmgit status
-frombranch1
+Hello susmgit statusfrombranch1 and from master
