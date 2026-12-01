@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Hello susmgit statusfrombranch1 and from master
+=======
+Hello susmgit status onetwo
+>>>>>>> new2
